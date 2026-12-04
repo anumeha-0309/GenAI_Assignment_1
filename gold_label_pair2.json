@@ -1,0 +1,21 @@
+{
+  "pair_id": "pour-hasan-pair2",
+  "domain": "chemical engineering / physical chemistry",
+  "paper_a": {
+    "title": "Langmuir Adsorption Kinetics in Liquid Media: Interface Reaction Model",
+    "authors": "Hamid R. K. N. Pour, Seyed Nezameddin Ashrafizadeh",
+    "year": 2021,
+    "doi_or_url": "https://doi.org/10.1021/acsomega.1c01449"
+  },
+  "paper_b": {
+    "title": "Comment on \"Langmuir Adsorption Kinetics in Liquid Media: Interface Reaction Model\"",
+    "authors": "Md Mehedi Hasan, Emmanuel D. Revellame",
+    "year": 2026,
+    "doi_or_url": "https://doi.org/10.1021/acsomega.6c00921"
+  },
+  "conflicting_claim": "The Interface Reaction Approach (IRA) provides a dimensionally valid kinetic model for liquid-phase Langmuir adsorption with rate constants ka (in m^3/s) and kd (in kg/s) independent of operating parameters.",
+  "conflict_type": "methodological_disagreement",
+  "evidence_a": "Theoretical Development section (eqs 3–13, Table 1, and eq 24): Formulates liquid-phase adsorption interface reaction rate equations and assigns units of m^3/s to ka and kg/s to kd in Table 1 while stating that these intrinsic rate constants are independent of operating conditions (initial concentration, adsorbent mass, solution volume).",
+  "evidence_b": "Dimensional analysis in the Comment (and Editor's Note): Demonstrates that assigning ka units of m^3/s and kd units of kg/s causes dimensional mismatches across terms in the fundamental rate equations, invalidating the derived kinetic expressions and parameter interpretations.",
+  "explanation": "Paper B challenges Paper A's mathematical and modeling methodology by showing that the assigned units for ka and kd create dimensional inconsistencies across terms in the rate equations. Because the dimensions do not match consistently, the resulting rate expressions and parameter interpretations require reformulation."
+}

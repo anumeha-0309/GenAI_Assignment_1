@@ -1,0 +1,21 @@
+{
+  "pair_id": "brito-cavalcante-pair3",
+  "domain": "pharmacology / biomedical sciences",
+  "paper_a": {
+    "title": "Evaluation of the Long-Term Administration of Proton Pump Inhibitors (PPIs) in the Mineral Nutrient's Bioavailability",
+    "authors": "Andréa Santana de Brito, Angerson Nogueira do Nascimento, Fernando Luiz Affonso Fonseca, Alexandre Minami Fioroto, Giuliana Petri, Rafaela Garcia Vidigal do Nascimento",
+    "year": 2025,
+    "doi_or_url": "https://doi.org/10.1021/acsomega.5c07700"
+  },
+  "paper_b": {
+    "title": "Comment on \"Evaluation of the Long-Term Administration of Proton Pump Inhibitors (PPIs) in the Mineral Nutrient's Bioavailability\"",
+    "authors": "Lourianne N. Cavalcante, Marcellus H. L. Ponte Souza",
+    "year": 2026,
+    "doi_or_url": "https://doi.org/10.1021/acsomega.6c04754"
+  },
+  "conflicting_claim": "Long-term oral omeprazole administration alters systemic mineral homeostasis (Fe, Ca, Mg, Zn, Cu, K) and hematological parameters in a way that supports clinical concerns of PPI-induced anemia, bone disease, and gastric cancer risk in humans.",
+  "conflict_type": "definition_scope_mismatch",
+  "evidence_a": "Experimental and Results & Discussion sections: Administers 0.68 mg/kg/day oral omeprazole to healthy adult male Wistar rats over 10, 30, and 60 days, reporting tissue- and time-dependent shifts in ICP-MS mineral concentrations (Fe, Ca, Mg, Zn, Cu, K) in blood, liver, stomach, and spleen along with hematological changes, and links the discussion to clinical risks of anemia, bone disease, and gastric cancer.",
+  "evidence_b": "Comment critique of dosing, pharmacodynamics, and clinical translation: Notes that 0.68 mg/kg/day is subtherapeutic in rodents (which metabolize drugs faster), points out that gastric pH/acid suppression and bone or neoplastic outcomes were not measured, and emphasizes that clinical risks are associated with inappropriate chronic PPI use without indication rather than properly indicated therapy.",
+  "explanation": "Paper A and Paper B differ in experimental scope and clinical translation rather than directly contradicting a single shared measurement. Paper B argues that a subtherapeutic rodent dose without verified acid suppression or disease endpoints—combined with species differences and clinical context around inappropriate PPI use—cannot be extrapolated to human anemia, bone disease, or cancer."
+}

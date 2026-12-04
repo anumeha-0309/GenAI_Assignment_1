@@ -1,0 +1,48 @@
+# Assignment 1: Detecting Disagreements Across Scientific Paper Pairs
+
+This repository contains the Jupyter Notebook, gold-label annotations, source PDFs, and report materials for evaluating automated disagreement detection and classification across three conflicting scientific paper pairs using two prompting strategies.
+
+## Paper Pairs
+
+- **`chen-liu-pair1` (Computer Science — Code Generation Benchmarks):** Compares HumanEval (Chen et al., 2021) with EvalPlus (Liu et al., 2023) on benchmark test rigor and code-generation evaluation.
+- **`pour-hasan-pair2` (Chemical Engineering / Physical Chemistry — Adsorption Kinetics):** Compares the interface reaction approach (IRA) for liquid-phase Langmuir adsorption kinetics (Pour & Ashrafizadeh, 2021) with Hasan & Revellame's (2026) Comment on formulation and dimensional consistency.
+- **`brito-cavalcante-pair3` (Pharmacology / Biomedical Sciences — Proton Pump Inhibitors and Clinical Claims):** Compares a rat study on prolonged oral omeprazole administration (de Brito et al., 2025; `acsomega.5c07700`) with Cavalcante & Souza's (2026) Comment (`acsomega.6c04754`) addressing dosing, unmeasured endpoints, and clinical extrapolation.
+
+## Setup & Execution
+
+1. Clone this repository and navigate to the `Assignment_1` directory:
+   ```bash
+   git clone <your-repository-url>
+   cd <your-repository-folder>/Assignment_1
+   ```
+2. Install the required Python dependencies:
+   ```bash
+   pip install google-genai pypdf jupyter
+   ```
+3. Set your API key in the environment before running the notebook (or enter it when prompted):
+   ```bash
+   export GEMINI_API_KEY="your_api_key_here"
+   ```
+4. Launch Jupyter from `Assignment_1` and run all cells in `part2_prompting.ipynb` in order. Predictions are generated using `gemini-3.5-flash-lite` (with `temperature=0.0` and fallback support to `gemini-3.8-flash`) on text extracted from the first two pages of each PDF under `PAPER A` and `PAPER B` delimiters, saving outputs to `outputs/`.
+
+## Summary of Evaluation Results
+
+| Pair | Strategy | Gold Type | Predicted Type | Match | Claim Check | Explanation Score (1–5) |
+| :--- | :--- | :--- | :--- | :---: | :---: | :---: |
+| `chen-liu-pair1` | `strategy1_zero_shot` | `methodological_disagreement` | `methodological_disagreement` | Yes | Yes | 4/5 |
+| `chen-liu-pair1` | `strategy2_structured_few_shot` | `methodological_disagreement` | `methodological_disagreement` | Yes | Yes | 4/5 |
+| `pour-hasan-pair2` | `strategy1_zero_shot` | `methodological_disagreement` | `methodological_disagreement` | Yes | Yes | 4/5 |
+| `pour-hasan-pair2` | `strategy2_structured_few_shot` | `methodological_disagreement` | `methodological_disagreement` | Yes | Yes | 4/5 |
+| `brito-cavalcante-pair3` | `strategy1_zero_shot` | `definition_scope_mismatch` | `methodological_disagreement` | No | Partial | 3/5 |
+| `brito-cavalcante-pair3` | `strategy2_structured_few_shot` | `definition_scope_mismatch` | `definition_scope_mismatch` | Yes | Yes | 5/5 |
+
+- **`strategy2_structured_few_shot`:** 3/3 (100.0%) conflict-type accuracy and 4.33/5 mean explanation score.
+- **`strategy1_zero_shot`:** 2/3 (66.7%) conflict-type accuracy and 3.67/5 mean explanation score.
+
+## Repository Contents
+
+- `pair_1_a.pdf` – `pair_3_b.pdf` — Source PDFs for all three paper pairs (6 files).
+- `gold_label_pair1.json`, `gold_label_pair2.json`, `gold_label_pair3.json` — Gold-label JSON files for each paper pair.
+- `outputs/` — Generated JSON outputs (`<pair_id>__<strategy>.json`, `all_part2_outputs.json`, and `evaluation_scores.json`).
+- `part2_prompting.ipynb` — Jupyter Notebook with PDF text extraction, prompting strategies, structured JSON schema output, gold-label comparison, and evaluation scoring.
+- `GenAI_1.pdf` — Finalized report (≤2 pages) covering paper pair selection, prompting strategies and results, failure analysis on `brito-cavalcante-pair3`, early-page limitations, and AI tool usage.

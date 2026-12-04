@@ -1,0 +1,62 @@
+[
+  {
+    "pair_id": "chen-liu-pair1",
+    "strategy": "strategy1_zero_shot",
+    "model": "gemini-3.5-flash-lite",
+    "prediction": {
+      "conflicting_claim": "Paper A claims that benchmarks like HumanEval accurately evaluate the functional correctness of LLM-generated code using handcrafted unit tests, whereas Paper B claims that HumanEval has insufficient testing and inadequate test cases that fail to catch flawed code.",
+      "conflict_type": "methodological_disagreement",
+      "explanation": "Paper A relies on the HumanEval benchmark and its handcrafted unit tests as a reliable standard for measuring whether synthesized code is functionally correct. In contrast, Paper B argues that HumanEval's test suite is severely insufficient in quantity and quality, allowing flawed code to falsely pass and leading to overinflated performance metrics for LLMs."
+    }
+  },
+  {
+    "pair_id": "chen-liu-pair1",
+    "strategy": "strategy2_structured_few_shot",
+    "model": "gemini-3.5-flash-lite",
+    "prediction": {
+      "conflicting_claim": "Existing benchmarks like HumanEval provide sufficient test-cases to accurately measure the functional correctness and true performance of LLM-synthesized code.",
+      "conflict_type": "methodological_disagreement",
+      "explanation": "Paper A relies on HumanEval's original set of hand-written unit tests to evaluate the functional correctness of generated code. Paper B argues that these standard benchmarks suffer from test insufficiency and fall short in capturing corner cases, leading to mis-ranking and inflated performance metrics. Therefore, the disagreement centers on the testing methodology and the adequacy of the evaluation framework's scope."
+    }
+  },
+  {
+    "pair_id": "pour-hasan-pair2",
+    "strategy": "strategy1_zero_shot",
+    "model": "gemini-3.5-flash-lite",
+    "prediction": {
+      "conflicting_claim": "Paper A claims that the proposed Interface Reaction Approach (IRA) model provides a mathematically sound, theoretically grounded framework yielding adsorption rate constants that are independent of operating parameters. Paper B contends that the IRA model contains fundamental dimensional inconsistencies and improper unit definitions, rendering the rate expressions and subsequent conclusions invalid.",
+      "conflict_type": "methodological_disagreement",
+      "explanation": "Paper A introduces a novel kinetic model for liquid-media adsorption based on a heterogeneous interface reaction concept to standardize rate constants. Paper B provides a critical commentary pointing out that the underlying mass-balance and rate equations suffer from dimensional flaws and ambiguous concentration definitions. Consequently, Paper B argues that the model's central claims regarding parameter independence and physical interpretation cannot be supported without complete mathematical reformulation."
+    }
+  },
+  {
+    "pair_id": "pour-hasan-pair2",
+    "strategy": "strategy2_structured_few_shot",
+    "model": "gemini-3.5-flash-lite",
+    "prediction": {
+      "conflicting_claim": "The interface reaction approach (IRA) model provides a valid, theoretically grounded framework yielding operating-parameter-independent adsorption rate constants.",
+      "conflict_type": "methodological_disagreement",
+      "explanation": "Paper A introduces the IRA model and claims its rate equations correctly characterize adsorption kinetics with parameter independence. Paper B disputes this by demonstrating dimensional inconsistencies and flawed assumptions in the model's rate expressions and units. Consequently, the disagreement focuses on the mathematical formulation and methodological validity of the proposed kinetic model."
+    }
+  },
+  {
+    "pair_id": "brito-cavalcante-pair3",
+    "strategy": "strategy1_zero_shot",
+    "model": "gemini-3.5-flash-lite",
+    "prediction": {
+      "conflicting_claim": "Paper A claims that prolonged administration of proton pump inhibitors (PPIs) leads to nutrient imbalances and physiological changes that suggest risks of conditions like microcytic anemia and bone malabsorption, whereas Paper B argues that these findings in rat models cannot be directly extrapolated to humans due to methodological limitations, subtherapeutic dosing, and physiological differences.",
+      "conflict_type": "methodological_disagreement",
+      "explanation": "Paper A utilizes a rat model treated with omeprazole to demonstrate that long-term PPI use negatively affects mineral bioavailability and hematological parameters. Paper B critiques this study, arguing that the chosen dosage is subtherapeutic for rodents, lacks pharmacodynamic verification of acid suppression, and suffers from interspecies physiological differences that make direct clinical translation invalid."
+    }
+  },
+  {
+    "pair_id": "brito-cavalcante-pair3",
+    "strategy": "strategy2_structured_few_shot",
+    "model": "gemini-3.5-flash-lite",
+    "prediction": {
+      "conflicting_claim": "Long-term administration of proton pump inhibitors (PPIs) causes clinically significant mineral deficiencies and adverse health conditions such as anemia and bone malabsorption.",
+      "conflict_type": "definition_scope_mismatch",
+      "explanation": "Paper A concludes based on a rodent model that prolonged PPI exposure impairs mineral bioavailability and causes physiological imbalances indicative of conditions like anemia and bone issues. Paper B argues that this interpretation overextends the findings due to methodological limitations, such as subtherapeutic dosing, lack of pharmacodynamic confirmation, and interspecies differences, and asserts that clinical data do not support direct causation of these diseases in humans. The disagreement centers on the appropriate scope and translational validity of animal-derived biochemical changes to human clinical outcomes."
+    }
+  }
+]

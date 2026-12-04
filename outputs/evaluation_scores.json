@@ -1,0 +1,44 @@
+[
+  {
+    "pair_id": "chen-liu-pair1",
+    "strategy": "strategy1_zero_shot",
+    "conflict_type": "methodological_disagreement",
+    "conflicting_claim": "Paper A claims that benchmarks like HumanEval accurately evaluate the functional correctness of LLM-generated code using handcrafted unit tests, whereas Paper B claims that HumanEval has insufficient testing and inadequate test cases that fail to catch flawed code.",
+    "explanation_score_1_to_5": 4
+  },
+  {
+    "pair_id": "chen-liu-pair1",
+    "strategy": "strategy2_structured_few_shot",
+    "conflict_type": "methodological_disagreement",
+    "conflicting_claim": "Existing benchmarks like HumanEval provide sufficient test-cases to accurately measure the functional correctness and true performance of LLM-synthesized code.",
+    "explanation_score_1_to_5": 4
+  },
+  {
+    "pair_id": "pour-hasan-pair2",
+    "strategy": "strategy1_zero_shot",
+    "conflict_type": "methodological_disagreement",
+    "conflicting_claim": "Paper A claims that the proposed Interface Reaction Approach (IRA) model provides a mathematically sound, theoretically grounded framework yielding adsorption rate constants that are independent of operating parameters. Paper B contends that the IRA model contains fundamental dimensional inconsistencies and improper unit definitions, rendering the rate expressions and subsequent conclusions invalid.",
+    "explanation_score_1_to_5": 4
+  },
+  {
+    "pair_id": "pour-hasan-pair2",
+    "strategy": "strategy2_structured_few_shot",
+    "conflict_type": "methodological_disagreement",
+    "conflicting_claim": "The interface reaction approach (IRA) model provides a valid, theoretically grounded framework yielding operating-parameter-independent adsorption rate constants.",
+    "explanation_score_1_to_5": 4
+  },
+  {
+    "pair_id": "brito-cavalcante-pair3",
+    "strategy": "strategy1_zero_shot",
+    "conflict_type": "methodological_disagreement",
+    "conflicting_claim": "Paper A claims that prolonged administration of proton pump inhibitors (PPIs) leads to nutrient imbalances and physiological changes that suggest risks of conditions like microcytic anemia and bone malabsorption, whereas Paper B argues that these findings in rat models cannot be directly extrapolated to humans due to methodological limitations, subtherapeutic dosing, and physiological differences.",
+    "explanation_score_1_to_5": 3
+  },
+  {
+    "pair_id": "brito-cavalcante-pair3",
+    "strategy": "strategy2_structured_few_shot",
+    "conflict_type": "definition_scope_mismatch",
+    "conflicting_claim": "Long-term administration of proton pump inhibitors (PPIs) causes clinically significant mineral deficiencies and adverse health conditions such as anemia and bone malabsorption.",
+    "explanation_score_1_to_5": 5
+  }
+]
