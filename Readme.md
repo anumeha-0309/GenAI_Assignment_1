@@ -45,4 +45,4 @@ This repository contains the Jupyter Notebook, gold-label annotations, source PD
 - `gold_label_pair1.json`, `gold_label_pair2.json`, `gold_label_pair3.json` — Gold-label JSON files for each paper pair.
 - `outputs/` — Generated JSON outputs (`<pair_id>__<strategy>.json`, `all_part2_outputs.json`, and `evaluation_scores.json`).
 - `part2_prompting.ipynb` — Jupyter Notebook with PDF text extraction, prompting strategies, structured JSON schema output, gold-label comparison, and evaluation scoring.
-- `GenAI_1.pdf` — Finalized report (≤2 pages) covering paper pair selection, prompting strategies and results, failure analysis on `brito-cavalcante-pair3`, early-page limitations, and AI tool usage.
+- `GenAI_Assignment_1_Report.pdf` — Finalized report (≤2 pages) covering paper pair selection, prompting strategies and results, failure analysis on `brito-cavalcante-pair3`, early-page limitations, and AI tool usage.
