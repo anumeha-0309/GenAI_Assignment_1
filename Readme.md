@@ -4,9 +4,15 @@ This repository contains the Jupyter Notebook, gold-label annotations, source PD
 
 ## Paper Pairs
 
-- **`chen-liu-pair1` (Computer Science — Code Generation Benchmarks):** Compares HumanEval (Chen et al., 2021) with EvalPlus (Liu et al., 2023) on benchmark test rigor and code-generation evaluation.
-- **`pour-hasan-pair2` (Chemical Engineering / Physical Chemistry — Adsorption Kinetics):** Compares the interface reaction approach (IRA) for liquid-phase Langmuir adsorption kinetics (Pour & Ashrafizadeh, 2021) with Hasan & Revellame's (2026) Comment on formulation and dimensional consistency.
-- **`brito-cavalcante-pair3` (Pharmacology / Biomedical Sciences — Proton Pump Inhibitors and Clinical Claims):** Compares a rat study on prolonged oral omeprazole administration (de Brito et al., 2025; `acsomega.5c07700`) with Cavalcante & Souza's (2026) Comment (`acsomega.6c04754`) addressing dosing, unmeasured endpoints, and clinical extrapolation.
+- **`chen-liu-pair1` (Computer Science — Code Generation Benchmarks):** Compares HumanEval ([Chen et al., 2021](https://doi.org/10.48550/arXiv.2107.03374)) with EvalPlus ([Liu et al., 2023](https://doi.org/10.48550/arXiv.2305.01210)) on benchmark test rigor and code-generation evaluation.
+  - **Paper A (`pair_1_a.pdf`):** [https://doi.org/10.48550/arXiv.2107.03374](https://doi.org/10.48550/arXiv.2107.03374)
+  - **Paper B (`pair_1_b.pdf`):** [https://doi.org/10.48550/arXiv.2305.01210](https://doi.org/10.48550/arXiv.2305.01210)
+- **`pour-hasan-pair2` (Chemical Engineering / Physical Chemistry — Adsorption Kinetics):** Compares the interface reaction approach (IRA) for liquid-phase Langmuir adsorption kinetics ([Islam et al., 2021](https://doi.org/10.1021/acsomega.1c01449)) with Hasan & Revellame's ([2026](https://doi.org/10.1021/acsomega.6c00921)) Comment on formulation and dimensional consistency.
+  - **Paper A (`pair_2_a.pdf`):** [https://doi.org/10.1021/acsomega.1c01449](https://doi.org/10.1021/acsomega.1c01449)
+  - **Paper B (`pair_2_b.pdf`):** [https://doi.org/10.1021/acsomega.6c00921](https://doi.org/10.1021/acsomega.6c00921)
+- **`brito-cavalcante-pair3` (Pharmacology / Biomedical Sciences — Proton Pump Inhibitors and Clinical Claims):** Compares a rat study on prolonged oral omeprazole administration ([de Brito et al., 2025](https://doi.org/10.1021/acsomega.5c07700); `acsomega.5c07700`) with Cavalcante & Souza's ([2026](https://doi.org/10.1021/acsomega.6c04754)) Comment (`acsomega.6c04754`) addressing dosing, unmeasured endpoints, and clinical extrapolation.
+  - **Paper A (`pair_3_a.pdf`):** [https://doi.org/10.1021/acsomega.5c07700](https://doi.org/10.1021/acsomega.5c07700)
+  - **Paper B (`pair_3_b.pdf`):** [https://doi.org/10.1021/acsomega.6c04754](https://doi.org/10.1021/acsomega.6c04754)
 
 ## Setup & Execution
 
