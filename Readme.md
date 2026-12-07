@@ -5,15 +5,21 @@ This repository contains the Jupyter Notebook, gold-label annotations, source PD
 ## Paper Pairs
 
 - **`chen-liu-pair1` (Computer Science — Code Generation Benchmarks):** Compares HumanEval (Chen et al., 2021) with EvalPlus (Liu et al., 2023) on benchmark test rigor and code-generation evaluation.
-- **`pour-hasan-pair2` (Chemical Engineering / Physical Chemistry — Adsorption Kinetics):** Compares the interface reaction approach (IRA) for liquid-phase Langmuir adsorption kinetics (Pour & Ashrafizadeh, 2021) with Hasan & Revellame's (2026) Comment on formulation and dimensional consistency.
+  - **Paper A (`pair_1_a.pdf`):** https://doi.org/10.48550/arXiv.2107.03374
+  - **Paper B (`pair_1_b.pdf`):** https://doi.org/10.48550/arXiv.2305.01210
+- **`pour-hasan-pair2` (Chemical Engineering / Physical Chemistry — Adsorption Kinetics):** Compares the interface reaction approach (IRA) for liquid-phase Langmuir adsorption kinetics (Islam et al., 2021) with Hasan & Revellame's (2026) Comment on formulation and dimensional consistency.
+  - **Paper A (`pair_2_a.pdf`):** https://doi.org/10.1021/acsomega.1c01449
+  - **Paper B (`pair_2_b.pdf`):** https://doi.org/10.1021/acsomega.6c00921
 - **`brito-cavalcante-pair3` (Pharmacology / Biomedical Sciences — Proton Pump Inhibitors and Clinical Claims):** Compares a rat study on prolonged oral omeprazole administration (de Brito et al., 2025; `acsomega.5c07700`) with Cavalcante & Souza's (2026) Comment (`acsomega.6c04754`) addressing dosing, unmeasured endpoints, and clinical extrapolation.
+  - **Paper A (`pair_3_a.pdf`):** https://doi.org/10.1021/acsomega.5c07700
+  - **Paper B (`pair_3_b.pdf`):** https://doi.org/10.1021/acsomega.6c04754
 
 ## Setup & Execution
 
-1. Clone this repository and navigate to the `Assignment_1` directory:
+1. Clone this repository and navigate to the project directory:
    ```bash
-   git clone <your-repository-url>
-   cd <your-repository-folder>/Assignment_1
+   git clone [https://github.com/anumeha-0309/GenAI_Assignment_1.git](https://github.com/anumeha-0309/GenAI_Assignment_1.git)
+   cd GenAI_Assignment_1
    ```
 2. Install the required Python dependencies:
    ```bash
@@ -23,7 +29,7 @@ This repository contains the Jupyter Notebook, gold-label annotations, source PD
    ```bash
    export GEMINI_API_KEY="your_api_key_here"
    ```
-4. Launch Jupyter from `Assignment_1` and run all cells in `part2_prompting.ipynb` in order. Predictions are generated using `gemini-3.5-flash-lite` (with `temperature=0.0` and fallback support to `gemini-3.8-flash`) on text extracted from the first two pages of each PDF under `PAPER A` and `PAPER B` delimiters, saving outputs to `outputs/`.
+4. Launch Jupyter from `GenAI_Assignment_1` and run all cells in `part2_prompting.ipynb` in order. Predictions are generated using `gemini-3.5-flash-lite` (with `temperature=0.0` and fallback support to `gemini-3.8-flash`) on text extracted from the first two pages of each PDF under `PAPER_A` and `PAPER_B` delimiters, saving outputs to `outputs/`.
 
 ## Summary of Evaluation Results
 
@@ -45,4 +51,4 @@ This repository contains the Jupyter Notebook, gold-label annotations, source PD
 - `gold_label_pair1.json`, `gold_label_pair2.json`, `gold_label_pair3.json` — Gold-label JSON files for each paper pair.
 - `outputs/` — Generated JSON outputs (`<pair_id>__<strategy>.json`, `all_part2_outputs.json`, and `evaluation_scores.json`).
 - `part2_prompting.ipynb` — Jupyter Notebook with PDF text extraction, prompting strategies, structured JSON schema output, gold-label comparison, and evaluation scoring.
-- `GenAI_1.pdf` — Finalized report (≤2 pages) covering paper pair selection, prompting strategies and results, failure analysis on `brito-cavalcante-pair3`, early-page limitations, and AI tool usage.
+- `GenAI_Assignment_1_Report.pdf` — Finalized report (≤2 pages) covering paper pair selection, prompting strategies and results, failure analysis on `brito-cavalcante-pair3`, early-page limitations, and AI tool usage.
