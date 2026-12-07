@@ -12,8 +12,8 @@ This repository contains the Jupyter Notebook, gold-label annotations, source PD
 
 1. Clone this repository and navigate to the `Assignment_1` directory:
    ```bash
-   git clone <your-repository-url>
-   cd <your-repository-folder>/Assignment_1
+  git clone https://github.com/anumeha-0309/GenAI_Assignment_1.git
+  cd GenAI_Assignment_1/Assignment_1
    ```
 2. Install the required Python dependencies:
    ```bash
