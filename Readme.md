@@ -10,10 +10,10 @@ This repository contains the Jupyter Notebook, gold-label annotations, source PD
 
 ## Setup & Execution
 
-1. Clone this repository and navigate to the `Assignment_1` directory:
+1. Clone this repository and navigate to the project directory:
    ```bash
-  git clone https://github.com/anumeha-0309/GenAI_Assignment_1.git
-  cd GenAI_Assignment_1/Assignment_1
+   git clone [https://github.com/anumeha-0309/GenAI_Assignment_1.git](https://github.com/anumeha-0309/GenAI_Assignment_1.git)
+   cd GenAI_Assignment_1
    ```
 2. Install the required Python dependencies:
    ```bash
@@ -23,7 +23,7 @@ This repository contains the Jupyter Notebook, gold-label annotations, source PD
    ```bash
    export GEMINI_API_KEY="your_api_key_here"
    ```
-4. Launch Jupyter from `Assignment_1` and run all cells in `part2_prompting.ipynb` in order. Predictions are generated using `gemini-3.5-flash-lite` (with `temperature=0.0` and fallback support to `gemini-3.8-flash`) on text extracted from the first two pages of each PDF under `PAPER A` and `PAPER B` delimiters, saving outputs to `outputs/`.
+4. Launch Jupyter from `GenAI_Assignment_1` and run all cells in `part2_prompting.ipynb` in order. Predictions are generated using `gemini-3.5-flash-lite` (with `temperature=0.0` and fallback support to `gemini-3.8-flash`) on text extracted from the first two pages of each PDF under `PAPER_A` and `PAPER_B` delimiters, saving outputs to `outputs/`.
 
 ## Summary of Evaluation Results
 
